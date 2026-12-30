@@ -1,4 +1,4 @@
-# Flipkart_Sales_data_sql_analysis
+# Flipkart_Sales_data_sql_analysis_questions
 
 
 1. Sales performance analysis
